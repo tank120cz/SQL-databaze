@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+*{
+    box-sizing: border-box;
+    font-family: 'Fira Code';
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+div{
+    display: flex;
+    background-color: rgb(66, 66, 66);
+    padding: 10px 10px;
+    border: 1px solid rgb(43, 43, 43);
+    margin: 5% 5%;
+    overflow: hidden;
+    border-radius: 25px;
+}
+p{
+    text-align: center;
+    font-size: large;
+    color: azure;
+}
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
